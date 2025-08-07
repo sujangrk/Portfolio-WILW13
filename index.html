@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pratina Gopali | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Pratina Gopali</h1>
+    <p class="intro">
+      I’m a passionate Full Stack Developer with a strong foundation in Python, Django, and JavaScript.
+      With a background in software engineering and hands-on experience building real-world applications,
+      I strive to create clean, scalable, and user-friendly solutions.
+    </p>
+    <div class="links">
+      <a href="https://github.com/" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/pratina-gopali-939405172/" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="projects">
+      <h2>Featured Projects</h2>
+      <div class="project">
+        <h3>Resume Builder App</h3>
+        <p>
+          A JavaFX-based resume builder with user/admin authentication and MySQL integration.
+          Enabled dynamic form generation and role-based access for users.
+        </p>
+        <ul>
+          <li>Tech: Java, MySQL, JavaFX</li>
+          <li>Role: Backend & UI Designer</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Multi-User Quiz App</h3>
+        <p>
+          Built a full-stack quiz application with authentication, random questions, and score tracking.
+        </p>
+        <ul>
+          <li>Tech: Django, SQLite, JavaScript</li>
+          <li>Role: Full Stack Developer</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Study Abroad Agency DB</h3>
+        <p>
+          Designed a relational database system to manage student profiles, courses, and application tracking for a study abroad consultancy.
+        </p>
+        <ul>
+          <li>Tech: MySQL, ERD Tool</li>
+          <li>Role: Database Designer</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Pratina Gopali</p>
+  </footer>
+</body>
+</html>
