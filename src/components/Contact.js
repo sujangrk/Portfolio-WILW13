@@ -1,6 +1,7 @@
+import emailjs from '@emailjs/browser';
 import { faEnvelope, faMapMarkerAlt, faPhone } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import './Contact.css';
 
@@ -16,6 +17,11 @@ const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null);
 
+  // Initialize EmailJS
+  useEffect(() => {
+    emailjs.init("YOUR_PUBLIC_KEY"); // You'll need to replace this with your actual EmailJS public key
+  }, []);
+
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -28,22 +34,36 @@ const Contact = () => {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    // Simulate form submission
-    setTimeout(() => {
+    try {
+      const result = await emailjs.sendForm(
+        'YOUR_SERVICE_ID', // EmailJS service ID
+        'YOUR_TEMPLATE_ID', // EmailJS template ID
+        e.target,
+        'YOUR_PUBLIC_KEY' // EmailJS public key
+      );
+
+      if (result.status === 200) {
+        setSubmitStatus('success');
+        setFormData({
+          name: '',
+          email: '',
+          subject: '',
+          message: ''
+        });
+      } else {
+        setSubmitStatus('error');
+      }
+    } catch (error) {
+      console.error('Email send failed:', error);
+      setSubmitStatus('error');
+    } finally {
       setIsSubmitting(false);
-      setSubmitStatus('success');
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
-      });
       
-      // Reset success message after 5 seconds
+      // Reset status messages after 5 seconds
       setTimeout(() => {
         setSubmitStatus(null);
       }, 5000);
-    }, 1500);
+    }
   };
 
   return (
@@ -72,7 +92,7 @@ const Contact = () => {
                 </div>
                 <div className="contact-text">
                   <h4>Email</h4>
-                  <p>your.email@example.com</p>
+                  <p>saisujangrk@gmail.com</p>
                 </div>
               </div>
 
@@ -82,7 +102,7 @@ const Contact = () => {
                 </div>
                 <div className="contact-text">
                   <h4>Phone</h4>
-                  <p>+1 (555) 123-4567</p>
+                  <p>+1 4376031676</p>
                 </div>
               </div>
 
@@ -92,7 +112,7 @@ const Contact = () => {
                 </div>
                 <div className="contact-text">
                   <h4>Location</h4>
-                  <p>Your City, Country</p>
+                  <p>Toronto, Canada</p>
                 </div>
               </div>
             </div>
@@ -164,6 +184,12 @@ const Contact = () => {
               {submitStatus === 'success' && (
                 <div className="success-message">
                   Thank you! Your message has been sent successfully. I'll get back to you soon.
+                </div>
+              )}
+              
+              {submitStatus === 'error' && (
+                <div className="error-message">
+                  Sorry, there was an error sending your message. Please try again or contact me directly at saisujangrk@gmail.com
                 </div>
               )}
             </form>

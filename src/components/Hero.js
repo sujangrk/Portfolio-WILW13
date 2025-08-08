@@ -17,7 +17,7 @@ const Hero = () => {
         <div className="hero-content">
           <div className="hero-text">
             <h1 className="hero-title">
-              Hi, I'm <span className="highlight">Your Name</span>
+              Hi, I'm <span className="highlight">Sujan Shrestha</span>
             </h1>
             <h2 className="hero-subtitle">Full Stack Developer</h2>
             <p className="hero-description">
@@ -35,13 +35,13 @@ const Hero = () => {
             </div>
 
             <div className="social-links">
-              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://github.com/sujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faGithub} />
               </a>
-              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://www.linkedin.com/in/saisujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faLinkedin} />
               </a>
-              <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://x.com/saisujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faTwitter} />
               </a>
             </div>
@@ -50,9 +50,7 @@ const Hero = () => {
           <div className="hero-image">
             <div className="profile-card">
               <div className="profile-image">
-                <div className="image-placeholder">
-                  <span>Your Photo</span>
-                </div>
+                <img src="/images/profile.jpg" alt="Sujan Shrestha" />
               </div>
             </div>
           </div>

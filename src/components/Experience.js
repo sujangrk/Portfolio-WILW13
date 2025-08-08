@@ -13,7 +13,7 @@ const Experience = () => {
       id: 1,
       title: "Full Stack Developer Intern",
       company: "Velocity Matrix",
-      location: "Your City, Country",
+      location: "Toronto, Canada",
       period: "Jan 2024 - Present",
       type: "Internship",
       description: [
@@ -23,39 +23,35 @@ const Experience = () => {
         "Participated in code reviews and followed best practices for software development",
         "Gained hands-on experience with version control, testing, and deployment processes"
       ],
-      technologies: ["React", "Node.js", "MongoDB", "Express", "JavaScript", "HTML/CSS"]
+      technologies: ["React", "Node.js", "MongoDB", "Express", "JavaScript"]
     },
     {
       id: 2,
-      title: "Junior Web Developer",
-      company: "Tech Solutions Inc.",
-      location: "Your City, Country",
-      period: "Sep 2023 - Dec 2023",
-      type: "Part-time",
+      title: "Software Developer",
+      company: "Cloud Tech Services",
+      location: "Kathmandu, Nepal",
+      period: "2022 - 2023",
+      type: "Full-time",
       description: [
-        "Assisted in developing responsive websites for small business clients",
-        "Worked with HTML, CSS, and JavaScript to create interactive web pages",
-        "Collaborated with designers to implement pixel-perfect UI designs",
-        "Performed website maintenance and bug fixes",
-        "Learned modern development tools and frameworks"
+        "Developed and maintained web applications with a focus on usability and performance",
+        "Collaborated with UI/UX designers to implement responsive and visually appealing interfaces",
+        "Worked with modern web technologies such as JavaScript, HTML, CSS, and React",
+        "Engaged in code reviews and contributed to continuous integration processes"
       ],
-      technologies: ["HTML", "CSS", "JavaScript", "WordPress", "Figma"]
+      technologies: ["JavaScript", "HTML", "CSS", "React", "Git"]
     },
     {
       id: 3,
-      title: "Frontend Developer Intern",
-      company: "Digital Agency Co.",
-      location: "Your City, Country",
-      period: "Jun 2023 - Aug 2023",
-      type: "Internship",
+      title: "UI/UX Designer",
+      company: "Butwal Technologies",
+      location: "Butwal, Nepal",
+      period: "2021 - 2022",
+      type: "Full-time",
       description: [
-        "Built responsive web components using React and modern CSS",
-        "Integrated APIs and third-party services into web applications",
-        "Optimized website performance and improved user experience",
-        "Participated in daily standups and agile development processes",
-        "Created documentation for code and development processes"
+        "Designed visual content including UI layouts, icons, and marketing materials",
+        "Collaborated with developers to implement responsive and user-friendly designs"
       ],
-      technologies: ["React", "CSS3", "REST APIs", "Git", "Webpack"]
+      technologies: ["Figma", "Adobe Creative Suite", "UI/UX Design", "Prototyping"]
     }
   ];
 

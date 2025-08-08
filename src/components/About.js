@@ -48,13 +48,16 @@ const About = () => {
 
             <div className={`personal-info scale-in ${isSectionVisible ? 'visible delay-400' : ''}`}>
               <div className="info-item">
-                <strong>Name:</strong> Your Name
+                <strong>Name:</strong> Sujan Shrestha
               </div>
               <div className="info-item">
-                <strong>Email:</strong> your.email@example.com
+                <strong>Email:</strong> saisujangrk@gmail.com
               </div>
               <div className="info-item">
-                <strong>Location:</strong> Your City, Country
+                <strong>Location:</strong> Toronto, Canada
+              </div>
+              <div className="info-item">
+                <strong>Phone:</strong> +1 4376031676
               </div>
               <div className="info-item">
                 <strong>Available:</strong> For new opportunities

@@ -12,10 +12,10 @@ const Education = () => {
   const education = [
     {
       id: 1,
-      degree: "Diploma in Full Stack Software Development",
+      degree: "Post Graduate (Full Stack Software Development)",
       institution: "Lambton College",
-      location: "Your City, Country",
-      period: "2023 - 2024",
+      location: "Toronto, Canada",
+      period: "January 2024 - Present",
       status: "In Progress",
       gpa: "3.8/4.0",
       description: "Comprehensive program covering modern web development technologies, database management, and software engineering principles.",
@@ -35,25 +35,25 @@ const Education = () => {
     },
     {
       id: 2,
-      degree: "Certificate in Web Development",
-      institution: "Tech Institute",
-      location: "Your City, Country",
-      period: "2022 - 2023",
+      degree: "Bachelor of Science in Computer Science & Information Technology",
+      institution: "Tribhuvan University",
+      location: "Nepal",
+      period: "2017 - 2021",
       status: "Completed",
-      gpa: "4.0/4.0",
-      description: "Intensive program focused on frontend and backend web development fundamentals.",
+      gpa: "3.5/4.0",
+      description: "Comprehensive undergraduate program covering computer science fundamentals, software engineering, and information technology principles.",
       coursework: [
-        "HTML5, CSS3 & Responsive Design",
-        "JavaScript ES6+ Programming",
-        "React.js & Component Architecture",
-        "RESTful API Development",
-        "Version Control with Git",
-        "Web Performance Optimization"
+        "Data Structures & Algorithms",
+        "Database Management Systems",
+        "Software Engineering",
+        "Web Development",
+        "Computer Networks",
+        "Operating Systems"
       ],
       achievements: [
         "Graduated with Honors",
         "Best Final Project Award",
-        "100% placement rate cohort"
+        "Academic Excellence Award"
       ]
     }
   ];

@@ -11,7 +11,7 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-content">
           <div className="footer-section">
-            <h3>Your Name</h3>
+            <h3>Sujan Shrestha</h3>
             <p>Full Stack Developer passionate about creating amazing digital experiences.</p>
           </div>
           
@@ -30,13 +30,13 @@ const Footer = () => {
           <div className="footer-section">
             <h4>Connect</h4>
             <div className="social-links">
-              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://github.com/sujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faGithub} />
               </a>
-              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://www.linkedin.com/in/saisujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faLinkedin} />
               </a>
-              <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://x.com/saisujangrk" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FontAwesomeIcon icon={faTwitter} />
               </a>
             </div>
